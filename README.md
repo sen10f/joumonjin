@@ -1,4 +1,6 @@
-# Caveman (Ultra Token Saver)
+# Joumonjin (日本語最適化Caveman)
+
+多分caveman互換。エイリアスはcaveman。後で変えるかも。
 
 AIエージェント / LLM 出力トークン超圧縮ルール＆スキル（日本語最適化 / デフォルト: **Ultra**）。
 敬語・前置き・冗長説明削除 ⇒ 技術精度 100% 維持 × 出力最大 ~80% 削減。
